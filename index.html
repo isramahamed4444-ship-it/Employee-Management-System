@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>EMS<span>.</span></h2>
+
+        <nav>
+            <a href="#" class="active">Dashboard</a>
+            <a href="#employees">Employees</a>
+            <a href="#departments">Departments</a>
+            <a href="#attendance">Attendance</a>
+            <a href="#payroll">Payroll</a>
+        </nav>
+    </div>
+
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>Employee Dashboard</h1>
+                <p>Welcome to your employee management system.</p>
+            </div>
+            <button id="addEmployeeBtn">+ Add Employee</button>
+        </header>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>Total Employees</h3>
+                <h1 id="totalEmployees">0</h1>
+            </div>
+
+            <div class="stat-card">
+                <h3>Active Employees</h3>
+                <h1 id="activeEmployees">0</h1>
+            </div>
+
+            <div class="stat-card">
+                <h3>Departments</h3>
+                <h1 id="totalDepartments">4</h1>
+            </div>
+
+            <div class="stat-card">
+                <h3>Monthly Payroll</h3>
+                <h1 id="totalPayroll">$0</h1>
+            </div>
+
+        </section>
+
+        <section class="employee-section" id="employees">
+
+            <h2>Employee Management</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search employees..."
+            >
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Position</th>
+                            <th>Department</th>
+                            <th>Status</th>
+                            <th>Salary</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="employeeTable"></tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <section class="employee-section" id="departments">
+            <h2>Departments</h2>
+            <div id="departmentList"></div>
+        </section>
+
+        <section class="employee-section" id="attendance">
+            <h2>Attendance Management</h2>
+            <p>Track your employees' daily attendance.</p>
+            <div id="attendanceList"></div>
+        </section>
+
+        <section class="employee-section" id="payroll">
+            <h2>Payroll Management</h2>
+            <p>Manage monthly employee salaries.</p>
+            <div id="payrollList"></div>
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
